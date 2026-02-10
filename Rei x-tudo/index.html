@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Rei do X-Tudo | Cardápio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Poppins&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <h1>🍔 Rei do X-Tudo</h1>
+  <p>O verdadeiro hambúrguer brasileiro</p>
+</header>
+
+<!-- ================= HAMBÚRGUERES ================= -->
+<section class="section">
+  <h2>🍔 Hambúrgueres</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="img-box">
+        <img src="images/Hambúrguer Clássico.jpeg" alt="Hambúrguer Clássico" loading="lazy">
+      </div>
+      <span class="price">R$ 12</span>
+      <h3>Hambúrguer Clássico</h3>
+      <p>Cheddar, alface, tomate, cebola roxa, picles e molho da casa</p>
+      <button onclick="addItem('Hambúrguer Clássico',12)">Adicionar</button>
+    </div>
+
+    <div class="card">
+      <div class="img-box">
+        <img src="images/Hambúrguer Crocante.jpeg" alt="Hambúrguer Crocante" loading="lazy">
+      </div>
+      <span class="price">R$ 10</span>
+      <h3>Hambúrguer Crocante</h3>
+      <p>Frango empanado, queijo, alface e barbecue</p>
+      <button onclick="addItem('Hambúrguer Crocante',10)">Adicionar</button>
+    </div>
+
+    <div class="card">
+      <div class="img-box">
+        <img src="images/Bacon Supremo.jpeg" alt="Bacon Supremo" loading="lazy">
+      </div>
+      <span class="price">R$ 14</span>
+      <h3>Bacon Supremo</h3>
+      <p>Hambúrguer duplo, bacon, cheddar e maionese defumada</p>
+      <button onclick="addItem('Bacon Supremo',14)">Adicionar</button>
+    </div>
+
+    <div class="card">
+      <div class="img-box">
+        <img src="images/Hambúrguer Especial.jpeg" alt="Hambúrguer Especial" loading="lazy">
+      </div>
+      <span class="price">R$ 18</span>
+      <h3>Hambúrguer Especial</h3>
+      <p>Costela 200g, brie, cebola caramelizada e maionese trufada</p>
+      <button onclick="addItem('Hambúrguer Especial',18)">Adicionar</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PORÇÕES ================= -->
+<section class="section">
+  <h2>🍟 Petiscos</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="img-box">
+        <img src="images/batata frita.jpeg" alt="Batata Frita" loading="lazy">
+      </div>
+      <span class="price">R$ 10</span>
+      <h3>Batata Frita</h3>
+      <p>Batata crocante acompanhada de molho da casa</p>
+      <button onclick="addItem('Batata Frita',10)">Adicionar</button>
+    </div>
+
+    <div class="card">
+      <div class="img-box">
+        <img src="images/batata rustica.jpeg" alt="Batata Rústica" loading="lazy">
+      </div>
+      <span class="price">R$ 10</span>
+      <h3>Batata Rútica</h3>
+      <p>Mandioca dourada e sequinha</p>
+      <button onclick="addItem('Mandioca Frita',10)">Adicionar</button>
+    </div>
+
+    <div class="card">
+      <div class="img-box">
+        <img src="images/nugetts.jpeg" alt="Nugetts" loading="lazy">
+      </div>
+      <span class="price">R$ 12</span>
+      <h3>Nugetts</h3>
+      <p>Anéis de cebola empanados</p>
+      <button onclick="addItem('Onion Rings',12)">Adicionar</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= BEBIDAS ================= -->
+<section class="section">
+  <h2>🥤 Bebidas</h2>
+
+  <div class="list">
+    <button onclick="addItem('Água',2)">Água — R$ 2</button>
+    <button onclick="addItem('Refrigerante Lata',5)">Refrigerante Lata — R$ 5</button>
+    <button onclick="addItem('Coca-Cola 2L',10)">Coca-Cola 2L — R$ 10</button>
+    <button onclick="addItem('Coca-Cola 2,5L',12)">Coca-Cola 2,5L — R$ 12</button>
+  </div>
+</section>
+
+<!-- ================= CARRINHO ================= -->
+<section class="cart">
+  <h2>🛒 Seu Carrinho</h2>
+
+  <div id="cartItems"></div>
+
+  <h3>Total: R$ <span id="total">0.00</span></h3>
+
+  <button class="finish" onclick="finishOrder()">
+    Finalizar Pedido no WhatsApp
+  </button>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <p>📍 Rua Principal, 123 — ☎️ (11) 99999-9999</p>
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
